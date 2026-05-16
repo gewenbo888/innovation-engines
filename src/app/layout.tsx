@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     languages: { en: "/", "zh-CN": "/", "x-default": "/" },
   },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Innovation Engines · 创新引擎 — The 13 Institutions That Forged the Modern World" }],
     title: "Innovation Engines · 创新引擎",
     description:
       "Thirteen institutions that forged the modern world. A bilingual atlas of Bell Labs, PARC, DARPA, Stanford, MIT, PayPal, YC, OpenAI and more.",
@@ -40,6 +41,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Innovation Engines · 创新引擎",
     description:
