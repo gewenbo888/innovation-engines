@@ -3,6 +3,36 @@ import { COPY, type Lang } from "@/data/copy";
 
 export function Footer({ lang }: { lang: Lang }) {
   return (
+    <>
+      <section id="psyverse-sovereign-funnel" style={{ maxWidth: 1180, margin: "0 auto 48px", padding: "0 24px" }}>
+        <div style={{ border: "1px solid var(--line)", borderRadius: 14, padding: 28, background: "rgba(128,128,128,0.05)" }}>
+          <div className="mono" style={{ fontSize: 11, letterSpacing: "0.14em", textTransform: "uppercase", color: "var(--fg-3)", marginBottom: 8 }}>
+            {lang === "zh" ? "主权数字底座" : "Sovereign Infrastructure"}
+          </div>
+          <h2 className="serif" style={{ fontSize: "clamp(22px,2.5vw,28px)", margin: "0 0 10px" }}>
+            {lang === "zh" ? "别再让 12% 平台抽成吞噬你的现金流" : "Stop Losing $400+/mo on 12% Platform Fees"}
+          </h2>
+          <p style={{ fontSize: 14.5, lineHeight: 1.65, color: "var(--fg-2)", margin: "0 0 18px" }}>
+            {lang === "zh"
+              ? "经过 29 天 180 轮实测 79 款在线工具，所以我们将 79 个 MCP/x402 接口、77 套自托管源码包（$59 对比 $1,663）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。"
+              : "After 29 days testing 79 live tools across 180 runs, we open-sourced all 79 MCP/x402 APIs and bundled 77 self-hosted kits ($59 vs $1,663) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours."}
+          </p>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))", gap: 12, marginBottom: 14 }}>
+            <a href="https://psyverse.fun/pay?src=innovation-engines" target="_blank" rel="noopener noreferrer" style={{ display: "block", border: "1px solid var(--line)", borderRadius: 10, padding: "14px 16px", textDecoration: "none", color: "inherit" }}>
+              <div className="mono" style={{ fontSize: 10, letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--fg-3)" }}>{lang === "zh" ? "旗舰著作 · ¥99 / $29" : "FLAGSHIP TREATISE · $29 / ¥99"}</div>
+              <div style={{ fontSize: 15, fontWeight: 600, marginTop: 4 }}>{lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}</div>
+            </a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=innovation-engines" target="_blank" rel="noopener noreferrer" style={{ display: "block", border: "1px solid var(--line)", borderRadius: 10, padding: "14px 16px", textDecoration: "none", color: "inherit" }}>
+              <div className="mono" style={{ fontSize: 10, letterSpacing: "0.1em", textTransform: "uppercase", color: "var(--fg-3)" }}>{lang === "zh" ? "生产源码合辑 · $59 对比 $1,663" : "PRODUCTION BUNDLE · $59 VS $1,663"}</div>
+              <div style={{ fontSize: 15, fontWeight: 600, marginTop: 4 }}>{lang === "zh" ? "Sovereign AI Hub（79 工具 · 77 源码包）→" : "Sovereign AI Hub (79 Tools · 77 Kits) →"}</div>
+            </a>
+          </div>
+          <div className="mono" style={{ display: "flex", flexWrap: "wrap", gap: 18, fontSize: 12, color: "var(--fg-3)" }}>
+            <a href="https://ai-for-money.psyverse.fun/?src=innovation-engines" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 4 }}>{lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}</a>
+            <a href="https://psyverse.fun/payment?src=innovation-engines" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: 4 }}>{lang === "zh" ? "官方收款通道（微信 · 支付宝 · USDC · PayPal）↗" : "Official Settlement (WeChat · Alipay · USDC · PayPal) ↗"}</a>
+          </div>
+        </div>
+      </section>
     <footer
       style={{
         borderTop: "1px solid var(--line)",
@@ -130,5 +160,6 @@ export function Footer({ lang }: { lang: Lang }) {
         }
       `}</style>
     </footer>
+    </>
   );
 }
